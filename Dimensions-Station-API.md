@@ -33,7 +33,13 @@ Route: `/api/dimensions/:dimensionID/tournament`
 - `GET`: Retrieve all tournaments created using `dimension.createTournament` where `dimension` is the dimension instance with id `dimensionID`
 
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID`
-- `GET`: Retrieve all data of the tournament instance with id `tournamentID` in dimension with id `dimensionID`
+- `GET`: Retrieve `status, state, competitors, name, configs` data fields of the tournament instance with id `tournamentID` in dimension with id `dimensionID`
+
+Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/matchQueue`
+- `GET`: Retrieve the current matchQueue of the tournament instance with id `tournamnetID` as an array
+
+Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/matches`
+- `GET`: Retrieve the ongoing matches of the tournament instance with id `tournamnetID` as an array of matches. The first element of each match is the match ID and the second element is the match data.
 
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/ranks`
 - `GET`: Retrieves the current rankings of all competitors in the tournament instance with id `tournamentID`
