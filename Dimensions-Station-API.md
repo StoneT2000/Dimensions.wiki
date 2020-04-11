@@ -2,6 +2,8 @@
 
 This is the API that is served automatically upon creation of a Dimension. It serves data on ongoing matches, tournaments and allows you to also directly control these matches and tournaments through the API.
 
+Typically, the API will be served at `http://localhost:9000`. Watch your logs to see if this is not the case (it may be that 9000 is busy and the station is served at 9001 instead)
+
 ## Dimensions
 Route: `/api/dimensions`
 - `GET`: Returns all observed dimensions
