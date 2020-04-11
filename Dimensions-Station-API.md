@@ -42,7 +42,7 @@ Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/matches`
 - `GET`: Retrieve the ongoing matches of the tournament instance with id `tournamnetID` as an array of matches. The first element of each match is the match ID and the second element is the match data.
 
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/ranks`
-- `GET`: Retrieves the current rankings of all competitors in the tournament instance with id `tournamentID`
+- `GET`: Retrieves the current rankings and rank states of all competitors in the tournament instance with id `tournamentID`
 
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/run`
 - `POST`: Runs the tournament with id `tournamentID` if it is not running at the moment
