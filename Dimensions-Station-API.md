@@ -4,9 +4,28 @@ This is the API that is served automatically upon creation of a Dimension. It se
 
 ## Dimensions
 Route: `/api/dimensions`
+- `GET`: Returns all observed dimensions
+
+Route: `/api/dimensions/:dimensionID`
+- `GET`: Returns all data of the dimension instance with id `dimensionID`
 
 ## Matches
 Route: `/api/dimensions/:dimensionID/match`
+- `GET`: Retrieve all matches created and ran using `dimension.createMatch` or `dimension.runMatch` where dimension is the dimension instance with id `dimensionID`
+
+Route: `/api/dimensions/:dimensionID/match/:matchID`
+-`GET`: Retrieve all data of the match instance with id `matchID` in dimension with id `dimensionID`
+
+Route: `/api/dimensions/:dimensionID/match/:matchID/results`
+-`GET`: Retrieve the results of the match instance with id `matchID` in dimension with id `dimensionID`
+
+Route: `/api/dimensions/:dimensionID/match/:matchID/run`
+-`POST`: Runs the match with id `matchID` if it is finished, currently stopped, or not running at the moment
+
+Route: `/api/dimensions/:dimensionID/match/:matchID/stop`
+-`POST`: Stops the match with id `matchID` if it currently running
+
+
 
 ## Tournaments
 Route: `/api/dimensions/:dimensionID/tournament`
