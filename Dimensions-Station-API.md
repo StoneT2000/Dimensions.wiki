@@ -15,6 +15,7 @@ Route: `/api/dimensions/:dimensionID/match`
 
 Route: `/api/dimensions/:dimensionID/match/:matchID`
 - `GET`: Retrieve all data of the match instance with id `matchID` in dimension with id `dimensionID`
+- `DELETE`: Deletes the match forever
 
 Route: `/api/dimensions/:dimensionID/match/:matchID/results`
 - `GET`: Retrieve the results of the match instance with id `matchID` in dimension with id `dimensionID`
@@ -36,15 +37,19 @@ Route: `/api/dimensions/:dimensionID/tournament/:tournamentID`
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/matchQueue`
 - `GET`: Retrieve the current matchQueue of the tournament instance with id `tournamnetID` as an array
 
-Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/matches`
-- `GET`: Retrieve the ongoing matches of the tournament instance with id `tournamnetID` as an array of matches. The first element of each match is the match ID and the second element is the match data.
+Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/match`
+- `GET`: Retrieve the ongoing matches of the tournament instance with id `tournamnetID` as a map of match ids to matches.
+
+Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/match/:matchID`
+- `GET`: Retrieves match with id `matchID` in the tournament
+- `DELETE`: Deletes the match with id `matchID`. This operation will result in a `FatalError` if the tournament type is RoundRobin or Elimination.
 
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/ranks`
 - `GET`: Retrieves the current rankings and rank states of all competitors in the tournament instance with id `tournamentID`
 
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/run`
-- `POST`: Runs the tournament with id `tournamentID` if it is not running at the moment
+- `POST`: Runs/resumes the tournament with id `tournamentID` if it is not running at the moment
 
-Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/run`
+Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/stop`
 - `POST`: Stops the tournament with id `tournamnetID` if it is currently running at the moment
 
