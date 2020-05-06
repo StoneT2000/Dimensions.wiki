@@ -4,3 +4,4 @@ This section is dedicated to security suggestions and how to use `secureMode` in
 
 ## Setting up secureMode
 
+## Best Practices
