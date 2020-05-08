@@ -4,4 +4,27 @@ This section is dedicated to security suggestions and how to use `secureMode` in
 
 ## Setting up secureMode
 
+To get `secureMode` working, you will need to be working on a MacOS or Linux platform. Windows is not supported at the moment. The two requirements right now is restricted bash and setting up a user called `dimensions_bot`
+
+### Setting up Restricted Bash
+
+You will also need to install restricted bash, which you can check by typing `rbash` into your console and seeing if you get a bash prompt. If you type `cd` and it says not `cd: restricted`, then you have a successfully working rbash.
+
+For MacOS, rbash is typically not installed and so you will need to create it. To do so, do the following:
+```sudo ln -s /bin/bash /usr/local/bin/rbash```
+If prompted, you will be required to enter your password.
+
+Now typing `rbash` into your console will bring up restricted bash.
+
+### Setting up the user
+
+You will also need to create a new user called `dimensions_bot`. This is simple to do on Linux, simply run the following
+
+```
+sudo useradd dimensions_bot
+```
+
+For MacOS, the easiest way is to go to System Preferences > Users & Groups. Then click the + button and type in a full name and account name of `dimensions_bot` and give it any password you want.
+
 ## Best Practices
+
