@@ -26,5 +26,15 @@ sudo useradd dimensions_bot
 
 For MacOS, the easiest way is to go to System Preferences > Users & Groups. Then click the + button and type in a full name and account name of `dimensions_bot` and give it any password you want.
 
+We will also need to set the bash for `dimensions_bot` by running
+
+```
+chsh -s /bin/rbash dimensions_bot
+```
+
+change `/bin/rbash` to `/usr/local/bin/rbash` or to where ever `rbash` located at.
+
+If you get an error about a `non-standard shell`, edit `/etc/shells` and add the line `/bin/rbash` or `/usr/local/bin/rbash` or to where ever rbash is located at.
+
 ## Best Practices
 
