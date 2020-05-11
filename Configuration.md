@@ -18,6 +18,8 @@ This is by default false. When set to true, it runs everything in secure mode by
 ## Design Options
 [Link to Documentation](https://stonet2000.github.io/Dimensions/interfaces/_design_index_.designoptions.html)
 
+The design options are typically used to configure the match engine and to set the default engine options for all matches.
+
 We pass in configurations as so
 ```js
 const MyDesign = require('./MyDesign');
@@ -28,6 +30,8 @@ These are the following fields you can put into the `designOptions` object
 `engineOptions` and `override`. See the [Engine Options](#engine-options) section for details on the engine. See below for info on the `override` field. Note that typically you should not be passing in the override field to a design built with Dimensions, it's used for custom designs only.
 
 ### Override Options
+
+[Link to Documentation](https://stonet2000.github.io/Dimensions/interfaces/_design_index_.customdesign.overrideoptions.html)
 
 The override options are for configuring a custom design and you pass override options as so
 
@@ -45,7 +49,11 @@ These are the following fields for the `overrideOptions` object
 
 `resultHandler`: This is a function that will take an array of result strings outputted by the `command` run with the above `arguments` as input. All output after the command run outputs `D_MATCH_FINISHED` are considered result strings and stored into the array that will then be sent to the `resultHandler`. This function is the replacement for the `getResults` function used typically in a Dimensions design, and whatever results the function returns will be the results resolved from running a match and the results passed into the tournament resultHandler.
 
-
 ## Engine Options
 
+[Link to Documentation](https://stonet2000.github.io/Dimensions/interfaces/_matchengine_index_.matchengine.engineoptions.html)
+
+The engine options dictate how the engine handles communication between agents and handle the agent processes. They are typically passed to the design constructor as discussed in the [design options section](#design-options) but can also be passed in at the match and tournament level to override options set at the design level.
+
 ## Match Options
+
