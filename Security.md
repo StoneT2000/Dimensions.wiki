@@ -39,7 +39,10 @@ If you get an error about a `non-standard shell`, edit `/etc/shells` and add the
 ## Best Practices
 ### General
 
-Ensure that you run any match and tournament as `sudo` and set `secureMode` to `true`. Furthermore, to limit the kind of system commands available to bots at runtime, make sure to create a folder with a limited set of binaries they can run such as `cp, ls, mv` and any other commands necessary for installing files and packages such as `npm` for javascript, `gcc/g++` for C/C++.
+Ensure that you run any match and tournament as `sudo` and set `secureMode` to `true`. Furthermore, to limit the kind of system commands available to bots at runtime, make sure to create a folder with a limited set of binaries they can run such as `cp, ls, mv` and any other commands necessary for installing files and packages such as `npm` for javascript, `gcc/g++` for C/C++. A quick command to add commands available for `dimensions_bot` such as `cp` is to run
+```bash
+sudo ln -s $(which cp) /path/to/restricted/binaries
+```
 
 Then, change or create a `.bash_profile` file for the `dimensions_bot` user in their home directory to have the following:
 ```
