@@ -41,6 +41,22 @@ If you get an error about a `non-standard shell`, edit `/etc/shells` and add the
 
 Ensure that you run any match and tournament as `sudo` and set `secureMode` to `true`. Furthermore, to limit the kind of system commands available to bots at runtime, make sure to create a folder with a limited set of binaries they can run such as `cp, ls, mv` and any other commands necessary for installing files and packages such as `npm` for javascript, `gcc/g++` for C/C++.
 
+Then, change or create a `.bash_profile` file for the `dimensions_bot` user in their home directory to have the following:
+```
+#!/bin/bash
+PATH=/path/to/restricted/binaries
+export PATH
+```
+And ensure that the `dimensions_bot` user can't change the `.bash_profile` by running 
+```
+sudo chown root:roott .bash_profile
+```
+on Linux or 
+```
+sudo chown root:staff .bash_profile
+```
+on MacOS
+
 ### Custom Design Best Security Practices
 
 `secureMode` should be set to `true`, and recall that this means you will need to run any match and tournament as `sudo`. Commands provided in the override options of a custom designs will be called by the root user, so ensure that the match is run as the `dimensions_bot` user using `sudo -H -u dimensions_bot run_cmd arg1 arg2`
