@@ -37,6 +37,9 @@ change `/bin/rbash` to `/usr/local/bin/rbash` or to where ever `rbash` located a
 If you get an error about a `non-standard shell`, edit `/etc/shells` and add the line `/bin/rbash` or `/usr/local/bin/rbash` or to where ever rbash is located at.
 
 ## Best Practices
+### General
+
+Ensure that you run any match and tournament as `sudo` and set `secureMode` to `true`. Furthermore, to limit the kind of system commands available to bots at runtime, make sure to create a folder with a limited set of binaries they can run such as `cp, ls, mv` and any other commands necessary for installing files and packages such as `npm` for javascript, `gcc/g++` for C/C++.
 
 ### Custom Design Best Security Practices
 
