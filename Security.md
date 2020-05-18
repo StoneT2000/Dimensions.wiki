@@ -8,7 +8,7 @@ To get `secureMode` working, you will need to be working on a MacOS or Linux pla
 
 ### Setting up Restricted Bash
 
-You will also need to install restricted bash, which you can check by typing `rbash` into your console and seeing if you get a bash prompt. If you type `cd` and it says not `cd: restricted`, then you have a successfully working rbash.
+You will also need to install restricted bash, which you can check by typing `rbash` into your console and seeing if you get a bash prompt. If you type `cd` and it says `cd: restricted`, then you have a successfully working rbash.
 
 For MacOS, rbash is typically not installed and so you will need to create it. To do so, do the following:
 ```sudo ln -s /bin/bash /usr/local/bin/rbash```
