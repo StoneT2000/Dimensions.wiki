@@ -49,7 +49,7 @@ export PATH
 ```
 And ensure that the `dimensions_bot` user can't change the `.bash_profile` by running 
 ```
-sudo chown root:roott .bash_profile
+sudo chown root:root .bash_profile
 ```
 on Linux or 
 ```
