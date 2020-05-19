@@ -20,7 +20,7 @@ ADMIN_PASSWORD=a_password_for_admin_account
 
 Then the standard two liner:
 ```
-let mongo = new Dimension.MongoDB('mongodb://localhost:27017/dimensions');
+let mongo = new Dimension.MongoDB('your_mongo_connection_string');
 await myDimension.use(mongo);
 ```
 
