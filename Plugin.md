@@ -9,15 +9,15 @@ is how simple it becomes to integrate a scalable database and user authenticatio
 
 ## Supported Plugins
 
-### Types:
+### Types
 
-There are three kinds of plugins, Storage, Database, and Other. 
+There are three kinds of plugins, **Storage**, **Database**, and **Other**. 
 
-Database Plugins are for setting up dimensions to store data onto a database, such as user data, match data, tournament statistics etc.
+**Database Plugins** are for setting up dimensions to store data onto a database, such as user data, match data, tournament statistics etc.
 
-Storage plugins are used for storing any match replays and user uploaded files such as bot files. NOTE that once a storage plugin is used, it should not be removed, otherwise matches won't run because bot files cannot be retrieved once they're stored into a storage service like Google Cloud Storage or AWS S3.
+**Storage plugins** are used for storing any match replays and user uploaded files such as bot files. NOTE that once a storage plugin is used, it should not be removed, otherwise matches won't run because bot files cannot be retrieved once they're stored into a storage service like Google Cloud Storage or AWS S3.
 
-Other plugins are usually just for configuration changes, such as changing default match configurations or match engine configurations to achieve certain specific engine behavior.
+**Other plugins** are usually just for configuration changes, such as changing default match configurations or match engine configurations to achieve certain specific engine behavior.
 
 ### MongoDB
 
