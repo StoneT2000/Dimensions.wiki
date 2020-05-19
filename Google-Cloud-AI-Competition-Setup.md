@@ -37,7 +37,7 @@ server {
     listen [::]:80;
     listen 80;
 
-    server_name ai.com www.ai.com
+    server_name ai.com www.ai.com;
 
     location / {
          proxy_pass http://localhost:9000;
