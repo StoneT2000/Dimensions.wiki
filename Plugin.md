@@ -19,7 +19,7 @@ ADMIN_PASSWORD=a_password_for_admin_account
 ```
 
 Then the standard two liner:
-```
+```js
 let mongo = new Dimension.MongoDB('your_mongo_connection_string');
 await myDimension.use(mongo);
 ```
@@ -29,7 +29,7 @@ Note that `myDimension.use` is a asynchronous function that resolves once a plug
 ### Google Cloud Storage
 
 To set up Google Cloud Storage for file storage (such as uploaded bots), run the following
-```
+```js
 let gcloudstorage = new Dimension.GCloudStorage({keyFilename: "keyfile.json"});
 await myDimension.use(gcloudstorage);
 ```
