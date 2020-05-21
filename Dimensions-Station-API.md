@@ -44,6 +44,9 @@ Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/match/:matchID`
 - `GET`: Retrieves match with id `matchID` in the tournament
 - `DELETE`: Deletes the match with id `matchID`. This operation will result in a `FatalError` if the tournament type is RoundRobin or Elimination.
 
+Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/match/:matchID/replay`
+- `GET`: Retrieves match replay with id `matchID` in the tournament
+
 Route: `/api/dimensions/:dimensionID/tournament/:tournamentID/ranks`
 - `GET`: Retrieves the current rankings and rank states of all competitors in the tournament instance with id `tournamentID`
 
