@@ -11,9 +11,8 @@ Here's the steps
 1. Login to https://console.cloud.google.com/. Sign up if you need to
 2. Create a new project and give it a name (like My AI Competition)
 3. Enter that new project and click `Create Instance` and give it a name and choose the machine type you want. Select `f1-micro` if you want to run this for free at no cost
-4. Change the boot disk from Debian to Ubuntu by selecting the Ubuntu choice for Operating System and version Ubuntu 16.04 LTS will work
-5. In the firewall setting allow HTTP traffic.
-6. Click the create button
+4. In the firewall setting allow HTTP traffic.
+5. Click the create button
 
 ## Installing
 
