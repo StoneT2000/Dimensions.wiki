@@ -2,7 +2,7 @@
 
 This is a quick tutorial on how to setup your own AI competition in 10 minutes with Google Cloud! It assumes some requirements and essentially lets you start up the [Stations API](https://github.com/StoneT2000/Dimensions/wiki/Dimensions-Station-API) on the google cloud instance so you can watch and view your competition as it runs.
 
-Requirements: [Google Cloud SDK](https://cloud.google.com/sdk/docs/quickstarts), A Dimensions design you want to use, a file to run a competition using the design (and some basic bots that will participate), and minimal knowledge of unix
+Requirements: [Google Cloud SDK](https://cloud.google.com/sdk/docs/quickstarts), a Dimensions design you want to use, and a file to run a competition using the design (and some basic bots that will participate).
 
 Here's the steps
 
