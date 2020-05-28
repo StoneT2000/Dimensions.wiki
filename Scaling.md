@@ -1,3 +1,5 @@
+WIP 
+
 To scale a competition, we rely on some fundamental components of web distributed systems designs that make it important and crucial for low cost, efficient competitions. First thing to ask is, what does scaling and distributed systems bring to you? It brings
 
 * High Availability and Reliability
