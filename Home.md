@@ -1,6 +1,6 @@
 Welcome to the Dimensions wiki!
 
-Here's some quick links to...
+Here's some quick links on
 
 [How to Design a Competition](https://github.com/StoneT2000/Dimensions/wiki/How-to-Design-a-Competition) - Provides tips and strategies to help develop a successful AI competition using Dimensions.
 
