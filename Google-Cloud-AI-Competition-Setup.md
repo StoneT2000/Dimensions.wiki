@@ -86,5 +86,5 @@ Then at your root directory which is where you copied your files over to, run
 pm2 start run.js
 ```
 And congratulations! You can now go to the same IP address and view the API defined by the [Stations API](https://github.com/StoneT2000/Dimensions/wiki/Dimensions-Station-API)
-For example, going to `http://ip_address/api/dimensions/0` gives you information on the first dimension created.
-`http://ip_address/api/dimensions/0/tournament/0/ranks` gives you information on the current rankings of the first tournament created and being run.
+For example, going to `http://ip_address/api/dimensions/` gives you information on all the dimensions available and 
+`http://ip_address/api/dimensions/<dimensions_id>/tournament/<tournament_id>/ranks` gives you information on the current rankings of the tournament with id `tournament_id` being run.
