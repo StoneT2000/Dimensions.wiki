@@ -64,4 +64,4 @@ on MacOS
 
 `secureMode` should be set to `true`, and recall that this means you will need to run any match and tournament as `sudo`. Commands provided in the override options of a custom designs will be called by the root user, so ensure that the match is run as the `dimensions_bot` user using `sudo -H -u dimensions_bot run_cmd arg1 arg2`
 
-There is limited amount of security dimensions can provide to custom designs, the most of which dimensions can do is keeping player bot code safe from other bots of being find and read/write them through system calls like `ls, cd, cat` etc. 
+There is limited amount of security dimensions can provide to custom designs, the most of which dimensions can do is keeping player bot code safe from being read/written by other bots them through system calls like `ls, cd, cat` etc. 
