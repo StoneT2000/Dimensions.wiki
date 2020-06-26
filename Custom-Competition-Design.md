@@ -69,10 +69,10 @@ Note that the result handler provided here also adheres to the [Trueskill Result
 
 Now that you have a custom Dimension `Design` called `myCustomDesign`, you can create a Dimension that works the same way as any other Dimension as usual:
 
-```
+```js
 let myDimension = Dimension.create(myCustomDesign, myDimensionConfigs);
 ```
-and it works exactly the same as it would if you use a non custom Dimension Design.
+and it works exactly the same as it would if you use a non custom Dimension Design. You can run matches, tournaments, add in a backing Database and/or Storage plugin and run on the cloud even.
 
 ### Examples
 
