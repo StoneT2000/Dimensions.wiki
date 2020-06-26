@@ -38,7 +38,9 @@ echo $results
 
 ### Step 2
 
-This is the last and also only section that requires any javascript/typescript for custom designs. We need to now create a Dimensions `Design` instance through the function `Dimension.Design.createCustom` and pass in three things, a path to `run.sh`, the arguments to `run.sh` to run a match, and a `resultHandler`. The result handler is a function that returns the match results based on what is printed out by `run.sh`. The following is a sample implementation that does all of this.
+This is the last and also only section that requires any javascript/typescript for custom designs. Let us create a file called `run.js`. 
+
+We need to now create a custom Dimensions `Design` instance through the function `Dimension.Design.createCustom` and pass in three things, a path to `run.sh`, the arguments to `run.sh` to run a match, and a `resultHandler`. The result handler is a function that returns the match results based on what is printed out by `run.sh`. The following is a sample implementation that does all of this.
 
 ```js
 const Dimension = require('dimensions-ai');
@@ -71,3 +73,9 @@ Now that you have a custom Dimension `Design` called `myCustomDesign`, you can c
 let myDimension = Dimension.create(myCustomDesign, myDimensionConfigs);
 ```
 and it works exactly the same as it would if you use a non custom Dimension Design.
+
+### Examples
+
+This is a list of sample code/repositories that make use of the Custom Design feature of Dimensions:
+
+Halite 4 - In this [repo](https://github.com/StoneT2000/Halite-4-Tournament-Runner), the files `run.sh` and `run.js` do exactly what this guide does, and wrap the [Halite 4 AI Competition](https://www.kaggle.com/c/halite) with Dimensions, enabling you to run a tournament with ease.
