@@ -84,4 +84,4 @@ If you want to kick start development on your own `design`, check out [/template
 
 Look into the documentation on [Match](https://stonet2000.github.io/Dimensions/classes/_match_index_.match.html) and [Agent](https://stonet2000.github.io/Dimensions/classes/_agent_index_.agent.html) for what data is available to you to use in your design.
 
-The next step of designing a competition involves designing a starter kit. Click [here]() for a tutorial on that!
+The next step of designing a competition involves designing a starter kit. Click [here](https://github.com/StoneT2000/Dimensions/wiki/Creating-a-Starter-kit) for a tutorial on that!
