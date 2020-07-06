@@ -1,5 +1,3 @@
-# Creating a Design
-
 First, think of a competiton idea. This can be as simple as Rock Paper Scissors (which we use as an example) to something as complex as [Battlecode](https://battlecode.org) or [Chess](https://en.wikipedia.org/wiki/Chess)
 
 Now, let's code it
