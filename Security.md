@@ -8,4 +8,4 @@ To get `secureMode` working, you will need to be working on a MacOS or Linux pla
 
 If you are running Dimensions within Docker already, make sure to be starting the container by mounting `/var/run/docker.sock` to the container. E.g., make sure to add `-v /var/run/docker.sock:/var/run/docker.sock` to the arguments when using `docker run`.
 
-On Google Cloud Compute Engines, if you are deploying from a container image, make sure to edit advanced configurations and add a volume mount (of type Directory) and put in `/var/run/docker.sock`.
+On Google Cloud Compute Engines, if you are deploying from a container image, make sure to edit advanced container options and add a volume mount (of type Directory) and put in `/var/run/docker.sock` as the `Host Mount` and `Host Path` and choose the `Read/Write` mode.
