@@ -80,6 +80,7 @@ These are the following (notable) fields of the `engineOptions` configuration ob
   - `memory.limit` is the number of bytes allowed for each agent. If an agent goes over this limit, the `memory.memoryCallback` function is called
   - `memory.memoryCallback` is the callback function called if an agent goes over the memory limit. By default, this kills the agent with the Match kill function, terminating the agent process. See documentation for function parameters
 
+- `noStdErr`: Whether agents output to standard error is logged to the console by the match engine or not. Default is true, so no output to standard error is logged to the console. However, this is still logged to a file if the match configuration has `storeErrorLogs` set to true.
 
 ## Match Options
 
