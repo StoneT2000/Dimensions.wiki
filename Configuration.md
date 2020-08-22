@@ -105,8 +105,8 @@ myDimension.runMatch(botList, yourDefaultMatchConfigs);
 
 These are the following (notable) fields of the configuration object for matches.
 
-- `agentOptions: object` - Agent configurations to use for every agent in a match
-- `engineOptions: object` - Engine configurations to use for the match
+- `agentOptions: object` - Agent configurations to use for every agent in a match, see [this for details](#agent-options). Default is whatever is set during creation of `Design`.
+- `engineOptions: object` - Engine configurations to use for the match, see [this for details](#engine-options). Default is whatever is set during creation of `Design`.
 - `loggingLevel: number` - The logging level to use in the match. Default is whatever is set for the dimension, which is by default `Logger.LEVEL.INFO` (equal to `3`)
 - `name: string` - The name for the match
 - `secureMode: boolean` - Whether to use `secureMode` in this match, default is whatever is set for the dimension, which is by default `false`
@@ -119,3 +119,9 @@ Any other field name can be mapped to any value you would like. Your custom fiel
 
 ## Agent Options
 
+[Link to Documentation](https://stonet2000.github.io/Dimensions/interfaces/_agent_index_.agent.options.html)
+
+Configurations for agents are passed in as part of the match configuration object detailed above.
+
+These are the following (notable) fields of the configuration object for agents.
+- `compileCommands: object` - A map from an extension string, e.g. `.js`, `.py` to an array of strings forming a list of commands used to compile this agent instead of the defaults. When there is no mapping, default compilation commands are used.
