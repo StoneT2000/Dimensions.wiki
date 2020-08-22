@@ -125,3 +125,11 @@ Configurations for agents are passed in as part of the match configuration objec
 
 These are the following (notable) fields of the configuration object for agents.
 - `compileCommands: object` - A map from an extension string, e.g. `.js`, `.py` to an array of strings forming a list of commands used to compile this agent instead of the defaults. When there is no mapping, default compilation commands are used.
+- `runCommands: object` - A map from an extension string, e.g. `.js`, `.py` to an array of strings forming a list of commands used to run this agent instead of the defaults. When there is no mapping, default run commands are used.
+- `image: string` - For use in `secureMode`. This is the docker image every agent will run on. The default is `docker.io/stonezt2000/dimensions_langs`, a standard image that contains all of the necessary build tools needed by all supported languages.
+- `maxCompileTime: number` - Maximum time in milliseconds allowed for the compile stage of a bot. Default is 1 minute (60,000 ms)
+- `maxInstallTime: number` - Maximum time allowed for an agent to spend on the installing step. This stage is always activated and used whenever a bot provides a `install.sh` file in the root of their directory. Default is 5 minutes (300,000 ms)
+
+
+
+
