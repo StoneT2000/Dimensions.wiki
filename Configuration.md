@@ -12,8 +12,7 @@ let myDimension = Dimension.create(dominationDesign, dimensionConfigs);
 
 These are the following fields you can put into the `dimensionConfigs` object
 
-`secureMode: boolean`
-This is by default false. When set to true, it runs everything in secure mode by default. This also requires you to setup security appropriately and run as root user. See https://github.com/StoneT2000/Dimensions/wiki/Security for details
+- `secureMode: boolean` - This is by default false. When set to true, it runs everything in secure mode by default. This also requires you to setup security appropriately and run as root user. See https://github.com/StoneT2000/Dimensions/wiki/Security for details
 
 ## Design Options
 [Link to Documentation](https://stonet2000.github.io/Dimensions/interfaces/_design_index_.designoptions.html)
@@ -41,13 +40,13 @@ const MyDesign = Dimension.Design.createCustom('name-of-design', overrideOptions
 
 These are the following fields for the `overrideOptions` object
 
-`active`: This is default true when using `createCustom` and otherwise false. Indicates whether we are running custom designs or not
+- `active: boolean` - This is default true when using `createCustom` and otherwise false. Indicates whether we are running custom designs or not
 
-`command`: This is the command to run that will run a match and send to the standard out any updates and match conclusion data. This is always executed in the same directory the dimension is created in.
+- `command: string` - This is the command to run that will run a match and send to the standard out any updates and match conclusion data. This is always executed in the same directory the dimension is created in.
 
-`arguments`: This is an array of strings that will always get passed into the command provided. There are a few special strings documented [here](https://stonet2000.github.io/Dimensions/enums/_matchengine_index_.matchengine.dynamicdatastrings.html) that will get replaced with dynamic data such as the ID of the agents in a match, the match ID, player names etc.
+- `arguments: string[]` - This is an array of strings that will always get passed into the command provided. There are a few special strings documented [here](https://stonet2000.github.io/Dimensions/enums/_matchengine_index_.matchengine.dynamicdatastrings.html) that will get replaced with dynamic data such as the ID of the agents in a match, the match ID, player names etc.
 
-`resultHandler`: This is a function that will take an array of result strings outputted by the `command` run with the above `arguments` as input. All output after the command run outputs `D_MATCH_FINISHED` are considered result strings and stored into the array that will then be sent to the `resultHandler`. This function is the replacement for the `getResults` function used typically in a Dimensions design, and whatever results the function returns will be the results resolved from running a match and the results passed into the tournament resultHandler.
+- `resultHandler: function` - This is a function that will take an array of result strings outputted by the `command` run with the above `arguments` as input. All output after the command run outputs `D_MATCH_FINISHED` are considered result strings and stored into the array that will then be sent to the `resultHandler`. This function is the replacement for the `getResults` function used typically in a Dimensions design, and whatever results the function returns will be the results resolved from running a match and the results passed into the tournament resultHandler.
 
 ## Engine Options
 
@@ -69,20 +68,20 @@ myDimension.runMatch(botList, {
 
 These are the following (notable) fields of the `engineOptions` configuration object
 
-- `commandDelimiter`: the delimiter to use to split messages sent by agents to then send to the `update` function in a `Design`, by default this is `,`. For example, if an agent sent `move a b 3,run 24 d,t 3` and the delimiter is ',' then the `Design.update` function will receive commands 'move a b 3' and 'run 24 d' and 't 3'
+- `commandDelimiter: string` - The delimiter to use to split messages sent by agents to then send to the `update` function in a `Design`, by default this is `,`. For example, if an agent sent `move a b 3,run 24 d,t 3` and the delimiter is ',' then the `Design.update` function will receive commands 'move a b 3' and 'run 24 d' and 't 3'
 
-- `commandFinishPolicy`: the method of which to use to determine when an agent is done sending commands and is ready for next turn. By default this is `'finish_symbol'`. It can also be `'line_count'`. If an agent is not marked as being done, and enough time passes, it will be seen as having timed out. 
+- `commandFinishPolicy: string` - The method of which to use to determine when an agent is done sending commands and is ready for next turn. By default this is `'finish_symbol'`. It can also be `'line_count'`. If an agent is not marked as being done, and enough time passes, it will be seen as having timed out. 
   - For `'finish_symbol'`, the engine will wait for the agent to send the `commandFinishSymbol` stored in the engine options. By default, it expects for `'D_FINISH'`.
   - For `'line_count'`, the engine will wait for the agent to send a specified number of lines of messages before marking the agent having finished their move. Or if the agent sends the `commandFinishSymbol`, the agent will be marked as having finished its move. See the documentation for the `commandLines` field for settings available for this finish policy
 
-- `memory`: configurations related to memory when running a match.
+- `memory: object` - Configurations related to memory when running a match.
   - `memory.active` if true (the default), then we monitor the memory of the agent.
   - `memory.limit` is the number of bytes allowed for each agent. If an agent goes over this limit, the `memory.memoryCallback` function is called
   - `memory.memoryCallback` is the callback function called if an agent goes over the memory limit. By default, this kills the agent with the Match kill function, terminating the agent process. See documentation for function parameters
 
-- `noStdErr`: Whether agents output to standard error is logged to the console by the match engine or not. Default is true, so no output to standard error is logged to the console. However, this is still logged to a file if the match configuration has `storeErrorLogs` set to true.
+- `noStdErr: boolean` - Whether agents output to standard error is logged to the console by the match engine or not. Default is true, so no output to standard error is logged to the console. However, this is still logged to a file if the match configuration has `storeErrorLogs` set to true.
 
-- `timeout`: configurations related to timeouts when running a match
+- `timeout: object` - Configurations related to timeouts when running a match
   - `timeout.active`: if true (the default), then if agent goes over a set max time, we call the `timeoutCallback` function
   - `timeout.max`: the max time allowed for each agent before the `timeoutCallback` function is called
   - `timeout.timeoutCallback` is the callback function called if an agent does not finish its move in time as determined by the `commandFinishPolicy` used. By default, this kills the agent with the Match kill function, terminating the agent process. See documentation for function parameters.
