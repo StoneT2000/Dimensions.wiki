@@ -55,5 +55,25 @@ These are the following fields for the `overrideOptions` object
 
 The engine options dictate how the engine handles communication between agents and handle the agent processes. They are typically passed to the design constructor as discussed in the [design options section](#design-options) but can also be passed in at the match and tournament level to override options set at the design level.
 
+Examples:
+
+```js
+let rpsDesign = new RockPaperScissorsDesign('RPS', {
+  engineOptions: yourEngineOptions,
+});
+
+myDimension.runMatch(botList, {
+  engineOptions: yourEngineOoptions,
+});
+```
+
+`commandDelimiter`: the delimiter to use to split messages sent by agents to then send to the `update` function in a `Design`, by default this is `,`. For example, if an agent sent `move a b 3,run 24 d,t 3` and the delimiter is ',' then the `Design.update` function will receive commands 'move a b 3' and 'run 24 d' and 't 3'
+
+`commandFinishPolicy`: the method of which to use to determine when an agent is done sending commands and is ready for next turn. By default this is `'finish_symbol'`. It can also be `'line_count'`. If an agent is not marked as being done, and enough time passes, it will be seen as having timed out.
+
+For `'finish_symbol'`, the engine will wait for the agent to send the `commandFinishSymbol` stored in the engine options. By default, it expects for `'D_FINISH'`.
+
+For `'line_count'`, the engine will wait for the agent to send a specified number of lines of messages before marking the agent having finished their move. Or if the agent sends the `commandFinishSymbol`, the agent will be marked as having finished its move.
+
 ## Match Options
 
