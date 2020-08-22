@@ -115,6 +115,7 @@ These are the following (notable) fields of the configuration object for matches
 - `storeReplay: boolean` - Whether or not to store a replay file if match results indicate a replay file was stored
 - `storeReplayDirectory: string` - Used only when a Storage plugin is used. Indicates the directory to use to store onto the storage. (Typically some path in the bucket).
 
+Any other field name can be mapped to any value you would like. Your custom fields in the match configs can then be read by the Design by looking at `match.configs`. E.g., the rock paper scissors example uses a `bestOf` field to determine how many rounds of RPS to run.
 
 ## Agent Options
 
