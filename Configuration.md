@@ -76,11 +76,16 @@ These are the following (notable) fields of the `engineOptions` configuration ob
   - For `'line_count'`, the engine will wait for the agent to send a specified number of lines of messages before marking the agent having finished their move. Or if the agent sends the `commandFinishSymbol`, the agent will be marked as having finished its move. See the documentation for the `commandLines` field for settings available for this finish policy
 
 - `memory`: configurations related to memory when running a match.
-  - `memory.active` is true (the default), then we monitor the memory of the agent.
+  - `memory.active` if true (the default), then we monitor the memory of the agent.
   - `memory.limit` is the number of bytes allowed for each agent. If an agent goes over this limit, the `memory.memoryCallback` function is called
   - `memory.memoryCallback` is the callback function called if an agent goes over the memory limit. By default, this kills the agent with the Match kill function, terminating the agent process. See documentation for function parameters
 
 - `noStdErr`: Whether agents output to standard error is logged to the console by the match engine or not. Default is true, so no output to standard error is logged to the console. However, this is still logged to a file if the match configuration has `storeErrorLogs` set to true.
+
+- `timeout`: configurations related to timeouts when running a match
+  - `timeout.active`: if true (the default), then if agent goes over a set max time, we call the `timeoutCallback` function
+  - `timeout.max`: the max time allowed for each agent before the `timeoutCallback` function is called
+  - `timeout.timeoutCallback` is the callback function called if an agent does not finish its move in time as determined by the `commandFinishPolicy` used. By default, this kills the agent with the Match kill function, terminating the agent process. See documentation for function parameters.
 
 ## Match Options
 
