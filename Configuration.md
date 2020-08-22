@@ -88,3 +88,33 @@ These are the following (notable) fields of the `engineOptions` configuration ob
 
 ## Match Options
 
+[Link to Documentation](https://stonet2000.github.io/Dimensions/interfaces/_match_index_.match.configs.html)
+
+Configurations are passed in as `defaultMatchConfigs` at the dimension or tournament level of which they will be used for every match unless overridden. Can also be passed to individual created matches using `Dimension.createMatch` or `Dimension.runMatch`
+
+Example:
+```js
+let RPSTournament = myDimension.createTournament(botList, {
+  ...,
+  defaultMatchConfigs: yourDefaultMatchConfigs
+  ...
+});
+
+myDimension.runMatch(botList, yourDefaultMatchConfigs);
+```
+
+These are the following (notable) fields of the configuration object for matches.
+
+- `agentOptions: object` - Agent configurations to use for every agent in a match
+- `engineOptions: object` - Engine configurations to use for the match
+- `loggingLevel: number` - The logging level to use in the match. Default is whatever is set for the dimension, which is by default `Logger.LEVEL.INFO` (equal to `3`)
+- `name: string` - The name for the match
+- `secureMode: boolean` - Whether to use `secureMode` in this match, default is whatever is set for the dimension, which is by default `false`
+- `storeErrorDirectory: string` - Directory to store error logs locally. When a Storage plugin is used, this indicates the path in the bucket to store the log in, and removes the local copy.
+- `storeErrorLogs: boolean` - Whether to store error output for each Match
+- `storeReplay: boolean` - Whether or not to store a replay file if match results indicate a replay file was stored
+- `storeReplayDirectory: string` - Used only when a Storage plugin is used. Indicates the directory to use to store onto the storage. (Typically some path in the bucket).
+
+
+## Agent Options
+
