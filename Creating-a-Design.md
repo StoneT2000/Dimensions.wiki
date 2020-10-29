@@ -37,7 +37,7 @@ Each `match` parameter passed in is of type [`Match`](https://stonet2000.github.
 
 `match.state` is a property that accessible through the `match` input parameter of all 3 lifecycle functions, and can be used to store any information that should be retained or use throughout the match. This could be results of past rounds in a best of 3 rock paper scissors game.
 
-`match.configs` is the same argument you pass in when running a `Match`, `Tournament` etc. You can send in same configurations such as how many rounds of rock paper scissors will be played.
+`match.configs` is the same argument you pass in when running a `Match`, `Tournament` etc. You can send in some configurations such as how many rounds of rock paper scissors will be played.
 
 `match.send(message, agentID or Agent)` sends a string `message` to the `agent` specified or the agent specified by its `agentID`. `match.sendAll(message)` sends the same message to all agents.
 
