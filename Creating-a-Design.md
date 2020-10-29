@@ -78,7 +78,7 @@ class RockPaperScissorsDesign extend Dimension.Design {
 
 An example of a rock paper scissors competition design can be found [here](https://github.com/StoneT2000/Dimensions/blob/master/examples/rock-paper-scissors/rps.js)
 
-Some existing `designs` are provided as examples at [/examples](https://github.com/StoneT2000/Dimensions/blob/master/examples/), which currently includes Rock Paper Scissors (RPS). A more advanced Halite 3 design using this framework has also been made and can be found [here](https://github.com/StoneT2000/dimensions-halite3). A hide and seek design was used in the an [AI competition at UCSD](https://github.com/acmucsd/hide-and-seek-ai).
+Some existing `designs` are provided as examples at [/examples](https://github.com/StoneT2000/Dimensions/blob/master/examples/), which currently includes Rock Paper Scissors (RPS). A more advanced Halite 3 design using this framework has also been made and can be found [here](https://github.com/StoneT2000/dimensions-halite3). A hide and seek design was used in the [AI competition at UCSD](https://github.com/acmucsd/hide-and-seek-ai).
 
 If you want to kick start development on your own `design`, check out [/templates/designs](https://github.com/StoneT2000/Dimensions/tree/master/templates/designs)
 
