@@ -34,11 +34,12 @@ Route: `/api/dimensions/:dimensionID/tournaments`
 Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID`
 - `GET`: Retrieve `status, state, competitors, name, configs` data fields of the tournament instance with id `tournamentID` in dimension with id `dimensionID`
 
-Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/matchQueue`
+Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/match-queue`
 - `GET`: Retrieve the current matchQueue of the tournament instance with id `tournamentID` as an array
+- `POST`: Queue a new match by providing `matchQueue` field in body, containing a list of array elements. Each array element is a list of string player Ids identifying the players to match up in a match.
 
 Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/match`
-- `GET`: Retrieve the ongoing matches of the tournament instance with id `tournamentID` as a map of match ids to matches.
+- `GET`: Retrieve the ongoing matches of the tournament instance with id `tournamentID`
 
 Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/match/:matchID`
 - `GET`: Retrieves match with id `matchID` in the tournament
@@ -49,6 +50,7 @@ Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/match/:matchID/re
 
 Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/ranks`
 - `GET`: Retrieves the current rankings and rank states of all competitors in the tournament instance with id `tournamentID`
+Can provide query params `limit` and `offset`
 
 Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/run`
 - `POST`: Runs/resumes the tournament with id `tournamentID` if it is not running at the moment
@@ -62,4 +64,8 @@ Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/configs`
 Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/reset`
 - `POST`: Resets the rankings of the tournament. Requires the tournament to be stopped first.
 
-Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/match/players`
+Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/match/players/:playerID`
+- `GET` : Retrieves all data relevant to player with id `playerID` in the tournament. 
+
+Route: `/api/dimensions/:dimensionID/tournaments/:tournamentID/match/players/:playerID/match`
+- `GET` : Retrieves past matches for player. Query params are `limit`, `offset`, and `order` of which order is by finish date of matches
