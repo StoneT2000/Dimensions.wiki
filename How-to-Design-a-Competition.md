@@ -4,7 +4,10 @@ I will define a few terms before proceeding:
 
 **Competition**: The competition is a collection and interactions of competitors, the competition design, and the processes that allow competitors to compete (e.g. agent submission page, rankings page, visualizers etc.)
 
+**Competition design**: This refers to the exact game a user's agent plays, whether it be against itself / the environment / or other users. This is usually fully described by a design spec documentation what one can do and not do in the game.
+
 **Agent**: The code and files that comprise a user's strategy to be employed in a competition design against self or others (and then usually ranked on a leaderboard)
+
 
 Assuming a generic competition aimed at a general audience and a wide range of abilities, the following are some general good design principles for a great competition:
 
@@ -14,6 +17,8 @@ Assuming a generic competition aimed at a general audience and a wide range of a
 - Excellent Feedback
 
 The first 2 points are general concepts about competition design. The rest of the points are applying design principles, a lot of which I have learned from competing in past competitions and from reading "The Design of Everyday Things" by Don Norman (which I highly recommend reading!). I will abbreviate this book as DOET whenever I reference it.
+
+Also it's really important to consider who your competition audience is. If everyone competing is a seasoned competitor and / or is highly skilled at these kind of competitions, the easy to start point won't be entirely applicable. Likewise, if everyone competing has little to no experience, you may want to avoid highly complex competition designs.
 
 ## Easy to Start
 
