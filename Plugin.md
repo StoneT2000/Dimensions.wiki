@@ -5,7 +5,7 @@ As an example,
 let mongo = new Dimension.MongoDB('mongodb://localhost:27017/dimensions');
 await myDimension.use(mongo)
 ```
-is how simple it becomes to integrate a scalable database and user authentication and login API straight into your dimension through the use of a plugin.
+is how simple it is to integrate a scalable database and user authentication and login API straight into your dimension through the use of a plugin.
 
 ## Supported Plugins
 
@@ -34,7 +34,7 @@ let mongo = new Dimension.MongoDB('your_mongo_connection_string');
 await myDimension.use(mongo);
 ```
 
-Note that `myDimension.use` is a asynchronous function that resolves once a plugin is ready to use. So we use await to make sure we don't run any code before the dimension is finished attaching the plugin.
+Note that `myDimension.use` is an asynchronous function that resolves once a plugin is ready to use. So we use await to make sure we don't run any code before the dimension is finished attaching the plugin.
 
 ### Google Cloud Storage
 
