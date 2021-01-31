@@ -12,7 +12,7 @@ let myDimension = Dimension.create(yourDesign, dimensionConfigs);
 
 These are the following fields you can put into the `dimensionConfigs` object
 
-- `secureMode: boolean` - This is by default false. When set to true, it runs everything in secure mode by default. This also requires you to setup security appropriately and run as root user. See https://github.com/StoneT2000/Dimensions/wiki/Security for details
+- `secureMode: boolean` - This is by default false. When set to true, every single match and tournament matches are run in secure mode by default. This also requires you to setup security appropriately. See https://github.com/StoneT2000/Dimensions/wiki/Security for details
 
 ## Design Options
 [Link to Documentation](https://stonet2000.github.io/Dimensions/interfaces/_design_index_.designoptions.html)
