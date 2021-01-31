@@ -1,7 +1,8 @@
 WIP
 
-With Dimensions, making visualizers become much easier and replays are more space efficient. In particular, we have the design running the matches also recreate matches from the same commands agents send to the engine, so our replays are comprised of just agent commands and any initial state information. 
+With Dimensions, making visualizers become much easier and replays are more space efficient. In particular, we have the design running the matches also recreate matches from the same commands agents send to the engine, so replays are comprised of just agent commands and any initial state information. This makes replay files very small, significantly lowering costs in storage.
 
+<!--
 Here's how to set it up
 
 Let's suppose you have a design made already. This could either be in a separate folder or in its own package. Suppose it's in the package `my_design`. 
@@ -15,3 +16,4 @@ npm i my_design
 ```
 
 Make sure
+-->
