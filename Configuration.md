@@ -7,7 +7,7 @@ This page is dedicated to explaining some the important configurations for Dimen
 We pass in configurations as so
 ```js
 const Dimension = require('dimensions-ai');
-let myDimension = Dimension.create(dominationDesign, dimensionConfigs);
+let myDimension = Dimension.create(yourDesign, dimensionConfigs);
 ```
 
 These are the following fields you can put into the `dimensionConfigs` object
